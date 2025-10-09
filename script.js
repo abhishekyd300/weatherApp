@@ -1,4 +1,3 @@
- <script>
 
     const apikey="64208ff08ca2039c8f31134dac9bd8fa";
     const apiurl="https://api.openweathermap.org/data/2.5/weather?q=";
@@ -58,5 +57,3 @@
             checkWeather(searchBox.value);
         }
     });
-        
- </script>   
